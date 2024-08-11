@@ -21,7 +21,7 @@
   <application
       android:label="Data Subscription Reference">
     <activity android:name=".MainActivity"
-        android:theme="@android:style/Theme.NoTitleBar"
+        android:theme="@style/Theme.CarUi.NoToolbar"
         android:exported="true">
       <intent-filter>
         <action android:name="android.intent.action.MAIN"/>
