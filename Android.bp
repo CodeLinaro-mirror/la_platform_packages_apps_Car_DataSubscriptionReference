@@ -29,8 +29,8 @@ android_app {
         "car-ui-lib",
     ],
 
-    resource_dirs: ["res"],
+    platform_apis: true,
 
-    sdk_version: "current",
+    resource_dirs: ["res"],
 
 }
