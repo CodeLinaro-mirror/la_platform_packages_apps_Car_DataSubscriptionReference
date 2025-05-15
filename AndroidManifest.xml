@@ -28,7 +28,7 @@
         <category android:name="android.intent.category.LAUNCHER"/>
       </intent-filter>
       <intent-filter>
-        <action android:name="android.intent.action.DATA_SUBSCRIPTION"/>
+        <action android:name="com.android.car.datasubscription.action.DATA_SUBSCRIPTION"/>
         <category android:name="android.intent.category.DEFAULT" />
       </intent-filter>
     </activity>
