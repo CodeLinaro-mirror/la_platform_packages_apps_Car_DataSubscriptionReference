@@ -24,10 +24,6 @@
         android:theme="@style/Theme.CarUi.NoToolbar"
         android:exported="true">
       <intent-filter>
-        <action android:name="android.intent.action.MAIN"/>
-        <category android:name="android.intent.category.LAUNCHER"/>
-      </intent-filter>
-      <intent-filter>
         <action android:name="com.android.car.datasubscription.action.DATA_SUBSCRIPTION"/>
         <category android:name="android.intent.category.DEFAULT" />
       </intent-filter>
