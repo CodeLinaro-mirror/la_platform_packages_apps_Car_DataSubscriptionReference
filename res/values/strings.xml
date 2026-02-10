@@ -19,4 +19,5 @@
   <string name="data_subscription_title" translatable="false">Get a Premium Connectivity subscription</string>
   <string name="data_subscription_description" translatable="false">Open your phone\'s camera app and focus on this code to automatically scan it. You’ll get a notification above the camera screen to continue.</string>
   <string name="data_subscription_button_text" translatable="false">Don\'t remind me again</string>
+  <string name="data_subscription_qr_code_content_description" translatable="false">Data subscription sign up QR code</string>
 </resources>
