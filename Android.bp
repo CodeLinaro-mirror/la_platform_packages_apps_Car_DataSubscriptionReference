@@ -24,12 +24,18 @@ android_app {
     srcs: ["src/**/*.java"],
 
     static_libs: [
-        "car-resource-common",
         "car-data-subscription-lib",
         "car-ui-lib",
+        "oem-token-lib",
     ],
 
     platform_apis: true,
+
+    libs: [
+        "token-shared-lib-prebuilt",
+    ],
+
+    enforce_uses_libs: false,
 
     resource_dirs: ["res"],
 
