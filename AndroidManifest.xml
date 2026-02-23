@@ -20,6 +20,7 @@
     android:versionName="1.0">
   <application
       android:label="Data Subscription Reference">
+    <uses-library android:name="com.android.oem.tokens" android:required="false"/>
     <activity android:name=".MainActivity"
         android:theme="@style/Theme.CarUi.NoToolbar"
         android:exported="true">
