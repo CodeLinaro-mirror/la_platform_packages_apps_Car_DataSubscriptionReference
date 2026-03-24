@@ -20,10 +20,12 @@ import android.app.Activity;
 import android.os.Bundle;
 import android.widget.Button;
 import com.android.car.datasubscription.R;
+import com.android.car.oem.tokens.Token;
 
 public class MainActivity extends Activity {
   @Override
   protected void onCreate(Bundle savedInstanceState) {
+    Token.applyOemTokenStyle(this);
     super.onCreate(savedInstanceState);
     setContentView(R.layout.main);
 
