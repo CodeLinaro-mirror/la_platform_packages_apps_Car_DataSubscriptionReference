@@ -35,7 +35,7 @@
         android:layout_height="wrap_content"
         android:text="@string/data_subscription_title"
         android:paddingHorizontal="@dimen/data_subscription_flow_horizontal_padding"
-        android:textAppearance="@style/TextAppearance.Car.Headline.Medium"/>
+        android:textAppearance="?attr/oemTextAppearanceHeadlineMedium"/>
 
     <TextView
         android:id="@+id/description"
