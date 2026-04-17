@@ -16,7 +16,11 @@
   -->
 
 <resources>
-  <dimen name="data_subscription_flow_margin">@*android:dimen/car_padding_6</dimen>
-  <dimen name="data_subscription_flow_horizontal_padding">@*android:dimen/car_padding_3</dimen>
-  <dimen name="data_subscription_flow_padding_bottom">@*android:dimen/car_padding_5</dimen>
+  <dimen name="data_subscription_flow_margin">48dp</dimen>
+  <dimen name="data_subscription_flow_horizontal_padding">16dp</dimen>
+  <dimen name="data_subscription_flow_padding_bottom">32dp</dimen>
+  <dimen name="data_subscription_content_width">640dp</dimen>
+  <dimen name="data_subscription_flow_padding">16dp</dimen>
+  <dimen name="data_subscription_flow_vertical_padding">16dp</dimen>
+  <dimen name="data_subscription_flow_title_padding">8dp</dimen>
 </resources>
